@@ -1,3 +1,8 @@
+# Development 
+
+Reading Android development guide first. [Developer Guide](https://developer.android.com/guide) 
+
+We have a rubric [proj1rubric](https://github.com/txt/se21/blob/master/docs/proj1rubric.md).
 
 
 Functions：
